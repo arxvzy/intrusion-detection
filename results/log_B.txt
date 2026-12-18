@@ -1,0 +1,7 @@
+
+Fitur std terkecil dibuang: ['urgent', 'num_shells', 'root_shell', 'num_failed_logins', 'num_access_files', 'dst_host_srv_diff_host_rate', 'diff_srv_rate', 'dst_host_diff_srv_rate', 'wrong_fragment']
+
+[B_low_std_dropped] Adaboost       acc=0.7367 macroF1=0.4695 time=73.3s (31 fitur)
+[B_low_std_dropped] RandomForest   acc=0.7587 macroF1=0.4916 time=0.6s (31 fitur)
+[B_low_std_dropped] ExtraTrees     acc=0.7566 macroF1=0.4864 time=0.5s (31 fitur)
+[B_low_std_dropped] GradientBoost  acc=0.7650 macroF1=0.5463 time=38.2s (31 fitur)

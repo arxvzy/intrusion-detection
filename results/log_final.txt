@@ -1,0 +1,14 @@
+
+Akurasi per tahap:
+ stage          A_all_features  B_low_std_dropped  C_final
+model                                                    
+Adaboost               0.7598             0.7367   0.7485
+ExtraTrees             0.7610             0.7566   0.7503
+GradientBoost          0.7744             0.7650   0.7509
+LogisticReg            0.7508                NaN   0.7047
+MLP                       NaN                NaN   0.7428
+RandomForest           0.7706             0.7587   0.7701
+
+Model akurasi tertinggi (final): RandomForest
+Model tercepat dgn akurasi <=1% dari terbaik: RandomForest
+Semua keluaran disimpan di: /home/claude/intrusion-detection/results

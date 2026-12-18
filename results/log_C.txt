@@ -1,0 +1,11 @@
+
+Fitur terpilih ensemble (19): ['service', 'src_bytes', 'dst_host_same_srv_rate', 'dst_host_serror_rate', 'dst_host_same_src_port_rate', 'dst_host_diff_srv_rate', 'count', 'dst_host_srv_count', 'diff_srv_rate', 'num_compromised', 'dst_bytes', 'protocol_type', 'logged_in', 'dst_host_srv_serror_rate', 'same_srv_rate', 'serror_rate', 'dst_host_count', 'srv_serror_rate', 'dst_host_rerror_rate']
+Fitur berkorelasi tinggi dibuang: ['dst_host_srv_serror_rate', 'serror_rate', 'srv_serror_rate']
+Fitur final (16): ['service', 'src_bytes', 'dst_host_same_srv_rate', 'dst_host_serror_rate', 'dst_host_same_src_port_rate', 'dst_host_diff_srv_rate', 'count', 'dst_host_srv_count', 'diff_srv_rate', 'num_compromised', 'dst_bytes', 'protocol_type', 'logged_in', 'same_srv_rate', 'dst_host_count', 'dst_host_rerror_rate']
+
+[C_final] LogisticReg    acc=0.7047 macroF1=0.4379 time=1.8s (16 fitur)
+[C_final] Adaboost       acc=0.7485 macroF1=0.4797 time=50.3s (16 fitur)
+[C_final] RandomForest   acc=0.7701 macroF1=0.4888 time=0.6s (16 fitur)
+[C_final] ExtraTrees     acc=0.7503 macroF1=0.4811 time=0.4s (16 fitur)
+[C_final] GradientBoost  acc=0.7509 macroF1=0.4779 time=43.6s (16 fitur)
+[C_final] MLP            acc=0.7428 macroF1=0.4811 time=28.3s (16 fitur)

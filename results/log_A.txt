@@ -1,0 +1,18 @@
+Train: (125973, 42)  Test: (10000, 42)
+Distribusi kelas (train):
+ xAttack
+normal    67343
+dos       45927
+probe     11656
+r2l         995
+u2r          52
+Name: count, dtype: int64 
+
+Kolom kategorikal di-encode : ['protocol_type']
+Fitur konstan dibuang       : ['num_outbound_cmds']
+
+[A_all_features] LogisticReg    acc=0.7508 macroF1=0.5093 time=4.9s (40 fitur)
+[A_all_features] Adaboost       acc=0.7598 macroF1=0.5124 time=88.7s (40 fitur)
+[A_all_features] RandomForest   acc=0.7706 macroF1=0.5113 time=0.6s (40 fitur)
+[A_all_features] ExtraTrees     acc=0.7610 macroF1=0.4972 time=0.6s (40 fitur)
+[A_all_features] GradientBoost  acc=0.7744 macroF1=0.5340 time=39.1s (40 fitur)

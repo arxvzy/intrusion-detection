@@ -1,0 +1,16 @@
+stage,model,n_features,accuracy,macro_f1,fit_time_s
+A_all_features,LogisticReg,40,0.7508,0.5092772534037471,4.86
+A_all_features,Adaboost,40,0.7598,0.5124263731173658,88.68
+A_all_features,RandomForest,40,0.7706,0.511333525248739,0.64
+A_all_features,ExtraTrees,40,0.761,0.49718075546178186,0.57
+A_all_features,GradientBoost,40,0.7744,0.534005955069961,39.11
+B_low_std_dropped,Adaboost,31,0.7367,0.4695049310796242,73.29
+B_low_std_dropped,RandomForest,31,0.7587,0.4916368443965086,0.57
+B_low_std_dropped,ExtraTrees,31,0.7566,0.48644276831752686,0.46
+B_low_std_dropped,GradientBoost,31,0.765,0.5462755071217569,38.19
+C_final,LogisticReg,16,0.7047,0.43793925050469334,1.8
+C_final,Adaboost,16,0.7485,0.4796532857441515,50.32
+C_final,RandomForest,16,0.7701,0.4888211311050196,0.65
+C_final,ExtraTrees,16,0.7503,0.48114422847327837,0.43
+C_final,GradientBoost,16,0.7509,0.47790549667601445,43.6
+C_final,MLP,16,0.7428,0.48112710043611384,28.25
