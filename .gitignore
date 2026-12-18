@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# dataset tidak di-upload (ikuti lisensi Kaggle); unduh manual ke folder data/
+data/*.csv
+data_synth/
