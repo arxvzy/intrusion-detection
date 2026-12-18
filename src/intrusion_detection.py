@@ -1,21 +1,3 @@
-"""
-Intrusion Detection (NSL-KDD style data) - reimplementation.
-
-Pipeline (mengikuti alur notebook acuan "Understanding Intrusion Detection",
-Kaggle - anirudh257, dengan perbaikan implementasi):
-
-  1. Load & preprocessing (encoding kategorikal, label encoding)
-  2. Eksperimen A : semua fitur (baseline)
-  3. Eksperimen B : buang fitur dengan standar deviasi terkecil
-  4. Seleksi fitur : gabungan top-N feature importance dari 4 model ensemble
-  5. Eksperimen C : fitur hasil ensemble - fitur berkorelasi tinggi
-                    (+ MLP sebagai tambahan)
-  6. Simpan metrik (CSV/JSON) dan grafik ke folder results/
-
-Contoh pemakaian:
-    python src/intrusion_detection.py --train data/Train_data.csv \
-                                      --test  data/test_data.csv
-"""
 from __future__ import annotations
 
 import argparse

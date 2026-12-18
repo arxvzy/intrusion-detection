@@ -1,6 +1,4 @@
-"""Membuat data sintetis berskema sama (42 kolom) HANYA untuk smoke-test pipeline.
-Hasil akurasi dari data ini TIDAK bermakna dan tidak boleh dilaporkan.
-"""
+
 import argparse
 import numpy as np
 import pandas as pd
